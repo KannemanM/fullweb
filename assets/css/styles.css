@@ -97,7 +97,7 @@ details p{color:var(--mut);padding:0 0 22px;font-size:.95rem}details a{color:#ff
 footer.site{border-top:1px solid var(--line);padding:28px 0;color:var(--dim);font:400 .8rem var(--mono)}
 footer.site .w{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
 .booking-section{scroll-margin-top:80px;padding:72px 0}
-.booking-section__heading{margin-bottom:24px}
+.booking-section__heading{margin-bottom:24px;text-align:center}
 .booking-section__heading .eyebrow{margin-bottom:8px}
 .container-cal {
   max-width: 75%;
