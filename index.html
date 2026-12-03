@@ -8,12 +8,13 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/css/styles.css">
 <script src="assets/js/section-reveal.js" defer></script>
+<script src="assets/js/cal-booking.js" defer></script>
 </head>
 <body>
 <header><div class="w nav">
 <a class="logo" href="#top" aria-label="FullWeb, inicio"><i></i>FullWeb</a>
 <nav class="links"><a href="#como">Cómo funciona</a><a href="#beneficios">Beneficios</a><a href="#precios">Precios</a><a href="#faq">Preguntas</a></nav>
-<div class="r"><a class="btn" href="https://trello.com/login" target="_blank" rel="noopener noreferrer">Mi tablero</a><a class="btn p" href="#llamada">Agendar llamada</a></div>
+<div class="r"><a class="btn" href="https://trello.com/login" target="_blank" rel="noopener noreferrer">Mi tablero</a><a class="btn p" href="#reserva">Agendar llamada</a></div>
 </div></header>
 
 <main id="top">
@@ -22,7 +23,7 @@
 <h1>Tu sitio web siempre al día. Un solo precio, todos los meses.</h1>
 <p class="lead">Diseño, desarrollo y mantenimiento web para que tu negocio nunca se quede atrás. Pedí los cambios que necesitás, sin presupuestos por cada tarea ni costos inesperados.</p>
 <p class="lead hero-followup">Trabajás directamente conmigo, con una tarifa mensual fija y la flexibilidad de pausar o cancelar cuando quieras.</p>
-<div class="cta"><a class="btn p l" href="#precios">Ver planes</a><a class="btn l" href="#llamada">Agendar una llamada de 15 min</a></div>
+<div class="cta"><a class="btn p l" href="#precios">Ver planes</a><a class="btn l" href="#reserva">Agendar una llamada de 15 min</a></div>
 <p class="note">La llamada es opcional: también podés suscribirte directamente.</p>
 <div class="win" role="img" aria-label="Ejemplo de la cola de pedidos: un pedido en curso, dos pendientes y dos listos">
 <div class="bar"><i></i><i></i><i></i><span>cola-de-pedidos · tu-sitio.com</span></div>
@@ -89,7 +90,7 @@ Mi objetivo es que tengas un desarrollador de confianza disponible todos los mes
 <h3 style="margin-top:20px;font-size:1.2rem">Plan Mensual</h3>
 <div class="amt"><strong>$400.000</strong><s>$480.000</s><span>ARS / mes</span></div>
 <ul><li>Una tarea en curso y pedidos en cola</li><li>Primer avance en 24-48 horas hábiles, según complejidad</li><li>Sitios web ilimitados</li><li>Landing pages incluidas</li><li>Optimización de velocidad (WPO) incluida</li><li>Hasta 2 personas por cuenta</li><li>Pausá o cancelá cuando quieras</li></ul>
-<a class="btn p" href="#llamada">Empezar ahora</a>
+<a class="btn p" href="#reserva">Empezar ahora</a>
 </div>
 <div class="side">
 <div class="card"><h3>Pausá cuando quieras</h3><p>¿Ya no tenés cambios para hacer en tu sitio? No hay problema. Solicitá una pausa cuando quieras. Seguí aprovechando el servicio hasta finalizar tu período pagado y no vuelvas a pagar hasta que decidas reactivar.
@@ -139,8 +140,18 @@ Tené en cuenta que las mensualidades no utilizadas no se acumulan ni generan sa
 <h2>Tu web necesita atención. Yo me encargo.</h2>
 <p class="lead" style="margin:16px auto 0">Dejá de perder tiempo buscando quién haga cada cambio de tu sitio. Con FullWeb tenés un desarrollador de confianza, un precio fijo y la libertad de trabajar a tu ritmo.</p>
 <p class="lead" style="margin:12px auto 0">¿Empezamos?</p>
-<div class="cta"><a class="btn p l" href="mailto:hola@fullweb.com.ar?subject=Quiero%20agendar%20una%20llamada">Agendá una llamada gratuita de 15 minutos</a><a class="btn l" href="mailto:hola@fullweb.com.ar">¿Preferís email? hola@fullweb.com.ar</a></div>
+<div class="cta"><a class="btn p l" href="#reserva">Agendá una llamada gratuita de 15 minutos</a><a class="btn l" href="mailto:hola@fullweb.com.ar">¿Preferís email? hola@fullweb.com.ar</a></div>
 </div></section>
+<section id="reserva" class="booking-section" aria-labelledby="booking-title" tabindex="-1">
+<div class="w">
+<div class="booking-section__heading"><div><p class="eyebrow">Agenda</p><h2 id="booking-title">Elegí día y horario</h2></div></div>
+<div class="container-cal">
+<div id="my-cal-inline-15min" class="cal-inline"></div>
+
+</div>      
+
+</div>
+</section>
 </main>
 
 <footer class="site"><div class="w"><span>© FullWeb · San Luis, Argentina</span><span><a href="#">Términos de servicio</a> &nbsp;·&nbsp; <a href="#">Política de privacidad</a></span></div></footer>

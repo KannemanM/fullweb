@@ -96,5 +96,16 @@ details p{color:var(--mut);padding:0 0 22px;font-size:.95rem}details a{color:#ff
 .final .w{position:relative}
 footer.site{border-top:1px solid var(--line);padding:28px 0;color:var(--dim);font:400 .8rem var(--mono)}
 footer.site .w{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+.booking-section{scroll-margin-top:80px;padding:72px 0}
+.booking-section__heading{margin-bottom:24px}
+.booking-section__heading .eyebrow{margin-bottom:8px}
+.container-cal {
+  max-width: 75%;
+  max-height: 840px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.cal-inline{width:100%;height:100%;overflow:scroll;background:#000}
 @media(max-width:860px){.g3,.price,.service-groups{grid-template-columns:1fr}.links,.nav .btn:not(.p){display:none}section{padding:60px 0}.hero{padding-top:64px}.q{grid-template-columns:18px 1fr auto}.q time{display:none}}
+@media(max-width:860px){.booking-section{padding:56px 0}.cal-inline{height:840px}}
 @media(prefers-reduced-motion:reduce){html.has-section-reveals main>section{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
