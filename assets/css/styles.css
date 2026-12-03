@@ -25,7 +25,7 @@ h3{font-size:1rem;font-weight:600;letter-spacing:-.01em}
 header{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.7);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;gap:28px;height:60px}
 .logo{font:600 1.05rem var(--mono);text-decoration:none;display:flex;align-items:center;gap:10px;letter-spacing:-.02em}
-.logo i{width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:12px solid #fff}
+.logo img{display:block;width:24px;height:24px;object-fit:contain;flex:none}
 .links{display:flex;gap:22px;font-size:.9rem;color:var(--mut)}.links a{text-decoration:none}.links a:hover{color:#fff}
 .nav .r{margin-left:auto;display:flex;gap:8px}
 /* hero */
